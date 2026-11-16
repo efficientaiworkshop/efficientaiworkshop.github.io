@@ -6,6 +6,12 @@ $body-link-color: #4f46e5;
 
 @import 'jekyll-theme-cayman';
 
+/* Revised deadlines: old date struck through, new date in red */
+.updated-date {
+  color: #d32f2f;
+  font-weight: bold;
+}
+
 /* Banner color and size */
 .page-header {
   /* Original Cayman colors: */

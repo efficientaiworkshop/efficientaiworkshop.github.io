@@ -79,8 +79,8 @@ All submissions must be made through the [Cyberchair submission portal](https://
 All deadlines are at 11:59 PM [Anywhere on Earth (AoE)](https://www.timeanddate.com/time/zones/aoe).
 
 - **Paper submission deadline:** October 29, 2026
-- **Notification of acceptance:** November 16, 2026
-- **Camera-ready deadline:** November 23, 2026
+- **Notification of acceptance:** <del>November 16, 2026</del> <span class="updated-date">November 20, 2026</span>
+- **Camera-ready deadline:** <del>November 23, 2026</del> <span class="updated-date">November 26, 2026</span>
 - **Workshop date:** TBD (between December 14–17, 2026)
 
 ## Invited Speakers
@@ -121,6 +121,10 @@ All deadlines are at 11:59 PM [Anywhere on Earth (AoE)](https://www.timeanddate.
     <span class="organizer-affil">UC Riverside</span>
   </div>
 </div>
+
+### Program Committee
+
+*To be announced.*
 
 ## Contact
 
