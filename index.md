@@ -124,7 +124,84 @@ All deadlines are at 11:59 PM [Anywhere on Earth (AoE)](https://www.timeanddate.
 
 ### Program Committee
 
-*To be announced.*
+<div class="pc-grid">
+  <div class="pc-member">
+    <span class="pc-name">Dawon Ahn</span>
+    <span class="pc-affil">University of California, Riverside</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Bita Azarijoo</span>
+    <span class="pc-affil">University of Southern California</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Tarlan Bahadori</span>
+    <span class="pc-affil">University of California, Riverside</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Kamya Batra</span>
+    <span class="pc-affil">Meta</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Ajay Boddepalli</span>
+    <span class="pc-affil">Walmart</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Satish Chandran</span>
+    <span class="pc-affil">University of California, Riverside</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Arshdeep Ghotra</span>
+    <span class="pc-affil">Independent Researcher</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Sowmya Kadali</span>
+    <span class="pc-affil">University of California, Riverside</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Sara Khosravi</span>
+    <span class="pc-affil">University of California, Los Angeles</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Chansong Lim</span>
+    <span class="pc-affil">University of California, Riverside</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Diego Minatel</span>
+    <span class="pc-affil">University of São Paulo</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Juntong Ni</span>
+    <span class="pc-affil">Emory University</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Het Patel</span>
+    <span class="pc-affil">University of California, Riverside</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Aninditha Ramesh</span>
+    <span class="pc-affil">DoorDash</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Tirtho Roy</span>
+    <span class="pc-affil">Iowa State University</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Nishant Shankar</span>
+    <span class="pc-affil">Oracle</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Srihari Srithar</span>
+    <span class="pc-affil">Tesla</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Akshay Suryawanshi</span>
+    <span class="pc-affil">Apple</span>
+  </div>
+  <div class="pc-member">
+    <span class="pc-name">Parth Tandel</span>
+    <span class="pc-affil">Amazon</span>
+  </div>
+</div>
 
 ## Contact
 
