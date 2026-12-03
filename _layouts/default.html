@@ -19,7 +19,7 @@
       <h1 class="project-name">{{ site.title_html | default: page.title | default: site.title | default: site.github.repository_name }}</h1>
       <h2 class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline }}</h2>
       {% if site.subtitle %}
-        <p class="project-date">{{ site.subtitle }}</p>
+        <p class="project-date">{{ site.subtitle }}{% if site.room %}<br>{{ site.room }}{% endif %}</p>
       {% endif %}
       {% if site.show_downloads %}
         <a href="{{ site.github.zip_url }}" class="btn">Download .zip</a>

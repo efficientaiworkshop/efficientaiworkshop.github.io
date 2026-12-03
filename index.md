@@ -81,7 +81,7 @@ All deadlines are at 11:59 PM [Anywhere on Earth (AoE)](https://www.timeanddate.
 - **Paper submission deadline:** October 29, 2026
 - **Notification of acceptance:** <del>November 16, 2026</del> <span class="updated-date">November 20, 2026</span>
 - **Camera-ready deadline:** <del>November 23, 2026</del> <span class="updated-date">November 26, 2026</span>
-- **Workshop date:** December 14, 2026, 8:30 AM–12:00 PM US Mountain Standard Time (MST, UTC−07:00), Maryvale B. See the [full IEEE BigData 2026 program](https://bigdataieee.org/BigData2026/assets/docs/ieee-bigdata-2026-program-schedule.pdf).
+- **Workshop date:** December 14, 2026, 8:30 AM–12:00 PM US Mountain Standard Time (MST, UTC−07:00), in room Maryvale B. See the [full IEEE BigData 2026 program](https://bigdataieee.org/BigData2026/assets/docs/ieee-bigdata-2026-program-schedule.pdf).
 
 ## Invited Speakers
 
