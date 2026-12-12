@@ -85,7 +85,34 @@ All deadlines are at 11:59 PM [Anywhere on Earth (AoE)](https://www.timeanddate.
 
 ## Invited Speakers
 
-*To be announced.*
+<div class="speakers">
+  <div class="speaker-card">
+    <div class="speaker-profile">
+      <a href="https://kaize0409.github.io/" target="_blank"><div class="organizer-photo"><img src="images/kaize.jpg" alt="Kaize Ding"></div></a>
+      <a href="https://kaize0409.github.io/" target="_blank" class="organizer-name">Kaize Ding</a>
+      <span class="organizer-role">Assistant Professor</span>
+      <span class="organizer-affil">Northwestern University</span>
+    </div>
+    <div class="speaker-talk">
+      <span class="talk-time">8:30 AM MST (UTC&minus;7)</span>
+      <p class="talk-title">Democratizing Agentic AI with Data-Efficient LLM Post-Training</p>
+      <p class="talk-abstract"><strong>Abstract:</strong> Agentic AI is the new frontier and poised to transform the future of our daily life. Such AI systems powered by LLM agents must learn not only to follow human preferences, but also to autonomously reason, make decisions, and collaborate to accomplish complex goals. However, post-training such systems often requires substantial human annotation, model interaction, and execution feedback. This talk explores data-efficient LLM post-training for democratizing agentic AI, including how human and AI feedback can be combined to improve preference alignment with limited human supervision, as well as how execution feedback can be used efficiently to orchestrate multi-agent systems.</p>
+    </div>
+  </div>
+  <div class="speaker-card">
+    <div class="speaker-profile">
+      <a href="https://nshah.net/" target="_blank"><div class="organizer-photo"><img src="images/neil.jpg" alt="Neil Shah"></div></a>
+      <a href="https://nshah.net/" target="_blank" class="organizer-name">Neil Shah</a>
+      <span class="organizer-role">Director of AI, Principal Scientist</span>
+      <span class="organizer-affil">Pinterest</span>
+    </div>
+    <div class="speaker-talk">
+      <span class="talk-time">10:30 AM MST (UTC&minus;7)</span>
+      <p class="talk-title">Self-Supervised User Profiles for Efficient LLM Personalization</p>
+      <p class="talk-abstract"><strong>Abstract:</strong> Personalizing large language models (LLMs) has become a central challenge as LLMs are deployed across recommendation, search, dialogue, and content generation – settings where the same query should yield different answers given different users. A promising route is to summarize each user’s interaction history into a natural-language memory or profile and prepend it to the prompt to facilitate personalization. Existing methods learn such profile generators with explicit rewards derived from labeled downstream tasks, which are expensive and sparse as they require annotated supervision for every target task. In light of this challenge, we introduce Bidirectional User Modeling via Profiles (BUMP), a self-supervised framework that trains a profile generator without any downstream labels. Evaluated on the LaMP benchmark, BUMP matches or outperforms closed-source APIs and prior methods relying on labeled rewards, while requiring no special task labels at training. The approach promotes inference efficiency and latency in LLM personalization and data efficiency via its self-supervised design.</p>
+    </div>
+  </div>
+</div>
 
 ## Organizers
 

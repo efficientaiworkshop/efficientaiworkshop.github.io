@@ -97,6 +97,59 @@ a.organizer-name:hover {
   color: #666;
 }
 
+/* Invited speakers: profile on the left, talk details on the right */
+.speakers {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.speaker-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.speaker-profile {
+  flex: 0 0 170px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.speaker-profile .organizer-photo img {
+  object-position: center;
+}
+
+.speaker-talk {
+  flex: 1;
+  min-width: 0;
+}
+
+.talk-time {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: $body-link-color;
+  margin-bottom: 0.3rem;
+}
+
+.main-content .talk-title {
+  font-size: 1.05rem;
+  font-weight: bold;
+  line-height: 1.35;
+  color: $section-headings-color;
+  margin: 0 0 0.6rem;
+}
+
+.main-content .talk-abstract {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  margin: 0;
+}
+
 /* Program committee: name with affiliation underneath */
 .pc-grid {
   display: grid;
@@ -200,6 +253,20 @@ a.organizer-name:hover {
   .project-date {
     word-break: break-word;
     overflow-wrap: anywhere;
+  }
+
+  .speaker-card {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .speaker-profile {
+    flex-basis: auto;
+  }
+
+  .speaker-talk {
+    text-align: left;
   }
 
   .organizers-grid {
